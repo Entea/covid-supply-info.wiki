@@ -51,3 +51,39 @@
     "created_at": "2020-07-16T16:50:21.383437Z"
 }
 ```
+
+# GET Need Types
+`GET /api/v1/need_types/` 
+
+**Headers:**
+
+|Name | Value|
+|-------------|-----------------|
+|`content-type` | `application/json`|
+|`Authorization` | `Token {token}`|
+
+
+```json
+{
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "id": 1,
+            "name": "test",
+            "measure": {
+                "id": 1,
+                "name": "test"
+            }
+        },
+        {
+            "id": 1,
+            "name": "test",
+            "measure": null
+        }
+    ]
+}
+
+```
+
