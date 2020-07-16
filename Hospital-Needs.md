@@ -87,3 +87,105 @@
 
 ```
 
+# Need Type Creation
+`POST /api/v1/need_types/` 
+
+**Headers:**
+
+|Name | Value|
+|-------------|-----------------|
+|`content-type` | `application/json`|
+|`Authorization` | `Token {token}`|
+
+
+**Body:**
+
+if user has selected measure from list you should send following DTO with `measure_id`:
+
+```json
+{
+	"name": "test need tye",
+	"measure_id": 1
+}
+```
+
+if user has not selected measure from list you should send following DTO:
+
+```json
+{
+	"name": "test need tye",
+	"measure_id": null
+}
+```
+
+**Note: If you have noticed, `measure_id` is required field**
+
+if success:
+
+```json
+{
+    "id": 4,
+    "name": "test need tye",
+    "measure": null
+}
+```
+
+# GET Measures
+`GET /api/v1/measures/` 
+
+**Headers:**
+
+|Name | Value|
+|-------------|-----------------|
+|`content-type` | `application/json`|
+|`Authorization` | `Token {token}`|
+
+
+```json
+{
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "id": 1,
+            "name": "test"
+        },
+        {
+            "id": 2,
+            "name": "test"
+        }
+    ]
+}
+
+```
+
+# Create Measure
+`POST /api/v1/measures/` 
+
+**Headers:**
+
+|Name | Value|
+|-------------|-----------------|
+|`content-type` | `application/json`|
+|`Authorization` | `Token {token}`|
+
+**Body:**
+
+```json
+{
+  "name": "Test measure"
+}
+
+```
+
+
+if success:
+
+```json
+{
+   "id": 1,
+   "name": "Test measure"
+}
+
+```
