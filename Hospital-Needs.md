@@ -1,3 +1,103 @@
+# GET Hospital Needs
+`GET /api/v1/hospital_needs/` 
+
+**Headers:**
+
+|Name | Value|
+|-------------|-----------------|
+|`content-type` | `application/json`|
+|`Authorization` | `Token {token}`|
+
+
+```json
+{
+    "count": 3,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "need_type": {
+                "id": 1,
+                "name": "test",
+                "measure": {
+                    "id": 1,
+                    "name": "test"
+                }
+            },
+            "hospital": {
+                "id": 1,
+                "name": "Test hospital",
+                "full_location": {
+                    "lat": 42.8689621,
+                    "lng": 74.5875711
+                },
+                "code": "123123",
+                "search_locality_id": 1,
+                "search_district_id": 1,
+                "search_region_id": 1,
+                "indicator": 27.7
+            },
+            "reserve_amount": 123,
+            "request_amount": 321,
+            "created_at": "2020-07-16T16:50:08.321308Z"
+        },
+        {
+            "need_type": {
+                "id": 1,
+                "name": "test",
+                "measure": {
+                    "id": 1,
+                    "name": "test"
+                }
+            },
+            "hospital": {
+                "id": 1,
+                "name": "Test hospital",
+                "full_location": {
+                    "lat": 42.8689621,
+                    "lng": 74.5875711
+                },
+                "code": "123123",
+                "search_locality_id": 1,
+                "search_district_id": 1,
+                "search_region_id": 1,
+                "indicator": 27.7
+            },
+            "reserve_amount": 123,
+            "request_amount": 321,
+            "created_at": "2020-07-16T16:50:21.383437Z"
+        },
+        {
+            "need_type": {
+                "id": 1,
+                "name": "test",
+                "measure": {
+                    "id": 1,
+                    "name": "test"
+                }
+            },
+            "hospital": {
+                "id": 2,
+                "name": "test",
+                "full_location": {
+                    "lat": 42.8689414,
+                    "lng": 74.5875663
+                },
+                "code": "123",
+                "search_locality_id": 1,
+                "search_district_id": 1,
+                "search_region_id": 1,
+                "indicator": 27.27
+            },
+            "reserve_amount": 3,
+            "request_amount": 8,
+            "created_at": "2020-07-16T02:55:23.082431Z"
+        }
+    ]
+}
+
+```
+
 # Hospital need creation
 `POST /api/v1/hospital_needs/` 
 
