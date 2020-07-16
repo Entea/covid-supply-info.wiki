@@ -1,4 +1,4 @@
-# User registration
+# Hospital need creation
 `POST /api/v1/hospital_needs/` 
 
 **Headers:**
