@@ -7,3 +7,6 @@
     * ### [Need Type Creation](Hospital-Needs#need-type-creation)
     * ### [GET Measures](Hospital-Needs#get-measures)
     * ### [Create Measure](Hospital-Needs#create-measure)
+
+- ## [Authorization Authentication](Authorization-and-Authentication)
+    * ### [Logout](Authorization-and-Authentication#logout)
