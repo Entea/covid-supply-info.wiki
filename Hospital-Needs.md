@@ -1,5 +1,5 @@
 # GET Hospital Needs
-`GET /api/v1/hospital_needs/` 
+`GET /api/v1/hospital-needs/` 
 
 **Headers:**
 
@@ -99,7 +99,7 @@
 ```
 
 # Hospital need creation
-`POST /api/v1/hospital_needs/` 
+`POST /api/v1/hospital-needs/` 
 
 **Headers:**
 
@@ -153,7 +153,7 @@
 ```
 
 # GET Need Types
-`GET /api/v1/need_types/` 
+`GET /api/v1/need-types/` 
 
 **Headers:**
 
@@ -188,7 +188,7 @@
 ```
 
 # Need Type Creation
-`POST /api/v1/need_types/` 
+`POST /api/v1/need-types/` 
 
 **Headers:**
 
